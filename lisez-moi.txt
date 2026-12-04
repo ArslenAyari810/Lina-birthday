@@ -1,0 +1,9 @@
+Musique personnelle (facultatif)
+
+Si vous possédez la chanson « Joyeux anniversaire » de Dorothée (ou une autre),
+déposez ici votre fichier audio nommé exactement :
+
+    joyeux-anniversaire.mp3
+
+Le lecteur du site le détecte automatiquement et le lit en boucle, sans internet,
+à la place du lecteur YouTube embarqué.
